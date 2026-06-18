@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="FBXBSP.png" width="320" alt="BSP to FBX Converter logo">
+</p>
+
 # BSP to FBX Converter
 
 Convert Jedi Academy (`.bsp`) maps into `.fbx` files with their textures and materials embedded, ready to import into Unreal Engine (or any other tool that reads FBX).
