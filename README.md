@@ -59,5 +59,10 @@ python -m PyInstaller --clean --noconfirm BSP2FBX_Converter.spec
 The built `.exe` will be in `dist/`.
 
 ## Credits
+## Video Tutorial
+
+📺 Watch the full setup and conversion guide:
+
+[YouTube Guide](https://www.youtube.com/watch?v=qneAidZQBY0)
 
 - [SomaZ/Blender_BSP_Importer](https://github.com/SomaZ/Blender_BSP_Importer) — does all the actual BSP/shader parsing this tool depends on.
