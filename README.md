@@ -12,6 +12,18 @@ It comes in two forms:
 
 Both drive Blender in the background to do the actual work, so Blender needs to be installed (see below) — neither tool reimplements BSP parsing itself.
 
+# BSP to FBX Converter (v2)
+
+Convert Jedi Academy (`.bsp`) maps into `.fbx` files with their textures and materials embedded, ready to import into Unreal Engine (or any other tool that reads FBX).
+
+**v2:** adds an opt-in fix for maps that looked washed-out/white in Blender's own viewer (see "Bake lightmap into diffuse texture" below) — not needed if you only import into Unreal.
+
+It comes in two forms:
+- **`BSP2FBX_Converter.exe`** — a standalone GUI, no installation needed.
+- **`Convert_BSP_to_FBX.bat`** — drag one or more `.bsp` files onto it for a quick, no-GUI conversion.
+
+Both drive Blender in the background to do the actual work, so Blender needs to be installed (see below) — neither tool reimplements BSP parsing itself.
+
 ## What you need installed
 
 1. **[Blender](https://www.blender.org/download/)** (tested on 4.2; other recent versions should work too).
